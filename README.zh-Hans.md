@@ -1,6 +1,6 @@
 # 气象小工具 2026
 
-[繁體中文（正體）](README.md)
+[繁體中文（正體）](README.md) | [English](README.en.md)
 
 VB.NET Windows Forms 气象工具，延续早期“气象小工具”的换算功能，并加入 Dvorak 强度对照、DVTS 报文解析与 ATCF 最佳路径资料解读。
 
